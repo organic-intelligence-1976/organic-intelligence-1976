@@ -16,16 +16,6 @@ of the SAIR Mathematics Distillation Challenge; currently competing in Stage 2.
 Explored pause-token architectures for OpenAI's Parameter Golf 16 MB challenge
 ([openai/parameter-golf#2037](https://github.com/openai/parameter-golf/pull/2037)).
 
-### Repositories
-
-| Repository | What it is |
-|---|---|
-| [synthetic-scientist](https://github.com/organic-intelligence-1976/synthetic-scientist) | The paper: manufactured competence deficits as training signal for reasoning recovery |
-| [thinker_lab](https://github.com/organic-intelligence-1976/thinker_lab) | Streamlined reimplementation of the two modules behind the paper — deficit generation + SFT → DPO recovery training |
-| [SAIR-Maths-Distillation-Stage-2](https://github.com/organic-intelligence-1976/SAIR-Maths-Distillation-Stage-2) | Working solver and research harness for SAIR Stage 2 — Lean-certified proofs and countermodels for equational theories |
-| [mirror_dossier_system](https://github.com/organic-intelligence-1976/mirror_dossier_system) | Prompt-pack-driven multi-agent dossier engine, extracted from a larger product |
-| [yc-concierge](https://github.com/organic-intelligence-1976/yc-concierge) | Voice/SMS/email concierge agent built in a day at YC's Call My Agent hackathon |
-| [poly-graph-site](https://github.com/organic-intelligence-1976/poly-graph-site) | Source for [poly-graph.ai](https://poly-graph.ai) |
+The repositories below are the working artifacts — each README explains what it is and what it is not.
 
 **Contact:** reza.jamei@gmail.com
-
