@@ -17,7 +17,8 @@ of the SAIR Mathematics Distillation Challenge. For Stage 2, see the
 and the [worked examples](https://github.com/organic-intelligence-1976/SAIR-Maths-Distillation-Stage-2/blob/main/archive/sair/README.md#stage-2--the-solver-and-its-evidence).
 For OpenAI's Parameter Golf 16 MB challenge, explored a few ways of giving a small model extra
 computation before it predicts: internal pause tokens, and a Coconut-style latent step, either
-trained end to end or read out by a small linear combiner fitted on a frozen base model.
+trained end to end or read out by a small linear combiner fitted on a frozen base model
+([code and what each run recorded](https://github.com/organic-intelligence-1976/parameter-golf-experiments)).
 
 **One consumer app.** [mirror.explorermind.ai](https://mirror.explorermind.ai): an LLM interviewer
 that builds and refines a written model of you as you answer. Every 2026 portfolio is contractually
