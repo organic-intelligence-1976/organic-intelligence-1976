@@ -12,9 +12,12 @@ Paper: [*Unsolved for the Model, Gradeable for Us*](https://organic-intelligence
 
 **Competitions.**
 [3rd place, Stage 1](https://competition.sair.foundation/leaderboard/mathematics-distillation-challenge-equational-theories-stage1)
-of the SAIR Mathematics Distillation Challenge; currently competing in Stage 2.
-Explored pause-token architectures for OpenAI's Parameter Golf 16 MB challenge
-([openai/parameter-golf#2037](https://github.com/openai/parameter-golf/pull/2037)).
+of the SAIR Mathematics Distillation Challenge. For Stage 2, see the
+[four submitted solvers](https://github.com/organic-intelligence-1976/SAIR-Maths-Distillation-Stage-2/tree/main/submission)
+and the [worked examples](https://github.com/organic-intelligence-1976/SAIR-Maths-Distillation-Stage-2/blob/main/archive/sair/README.md#stage-2--the-solver-and-its-evidence).
+For OpenAI's Parameter Golf 16 MB challenge, explored a few ways of giving a small model extra
+computation before it predicts: internal pause tokens, and a Coconut-style latent step, either
+trained end to end or read out by a small linear combiner fitted on a frozen base model.
 
 **One consumer app.** [mirror.explorermind.ai](https://mirror.explorermind.ai): an LLM interviewer
 that builds and refines a written model of you as you answer. Every 2026 portfolio is contractually
